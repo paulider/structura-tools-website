@@ -91,13 +91,11 @@ window.StructuraHomeLocales.it={
   "workflowExtraDesc": "Se necessario, aggiungi ponti o rotatorie alla rete.",
   "workflowShotsKicker": "DENTRO ROAD CLICK",
   "workflowShotsTitle": "Un'interfaccia guidata, senza menu complicati.",
-  "workflowShotsIntro": "Tre viste dei menu del plugin: configurazione in cinque fasi, scelta del terreno e controllo della segnaletica.",
+  "workflowShotsIntro": "Tre viste originali dell'interfaccia di Road Click: il pannello a cinque fasi, la galleria dei semafori e i controlli della segnaletica orizzontale.",
   "workflowShotsAria": "Anteprime dell'interfaccia di Road Click",
   "workflowShotMainAlt": "Apri il pannello di configurazione guidata di Road Click",
-  "workflowShotTerrainAlt": "Apri il menu di selezione del terreno di Road Click",
   "workflowShotMarkingsAlt": "Apri il menu della segnaletica orizzontale di Road Click",
   "workflowShotMainTitle": "01 / Configurazione guidata",
-  "workflowShotTerrainTitle": "02 / Scelta del terreno",
   "workflowShotMarkingsTitle": "03 / Segnaletica e cartelli",
   "workflowShotOpen": "Ingrandisci ↗",
   "workflowShotsDisclaimer": "Interfaccia autentica di Road Click renderizzata con HTML, CSS e risorse originali del plugin. Le impostazioni sono esemplificative; non sono schermate di una sessione SketchUp in esecuzione.",
@@ -108,5 +106,7 @@ window.StructuraHomeLocales.it={
   "workflowStageRoad": "02 / TIPO DI STRADA",
   "workflowStageJunctions": "03 / INCROCI",
   "workflowStageMarkings": "04 / SEGNALETICA",
-  "workflowStageOptional": "05 / OPZIONALE"
+  "workflowStageOptional": "05 / OPZIONALE",
+  "workflowShotSignalsAlt": "Apri la galleria dei modelli di semafori di Road Click",
+  "workflowShotSignalsTitle": "02 / Semafori"
 };
