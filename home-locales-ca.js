@@ -103,5 +103,10 @@ window.StructuraHomeLocales.ca={
   "workflowShotsDisclaimer": "Previsualitzacions de la interfície reconstruïdes a partir del build de desenvolupament facilitat. Els valors són il·lustratius; no és una sessió gravada de SketchUp.",
   "workflowAfterKicker": "QUAN LA CONFIGURACIÓ ESTIGUI LLESTA",
   "workflowAfterTitle": "Dibuixa → Edita → Genera la xarxa.",
-  "workflowAfterDesc": "Amb Dibuixa, marca els trams de carretera per punts. Si cal, modifica la xarxa amb Edita i després prem Genera la xarxa per crear la geometria configurada."
+  "workflowAfterDesc": "Amb Dibuixa, marca els trams de carretera per punts. Si cal, modifica la xarxa amb Edita i després prem Genera la xarxa per crear la geometria configurada.",
+  "workflowStageTerrain": "01 / TERRENY",
+  "workflowStageRoad": "02 / TIPUS DE VIA",
+  "workflowStageJunctions": "03 / CRUÏLLES",
+  "workflowStageMarkings": "04 / MARQUES",
+  "workflowStageOptional": "05 / OPCIONAL"
 };
