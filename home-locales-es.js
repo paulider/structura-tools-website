@@ -100,7 +100,7 @@ window.StructuraHomeLocales.es={
   "workflowShotTerrainTitle": "02 / Selección de terreno",
   "workflowShotMarkingsTitle": "03 / Marcas y señales",
   "workflowShotOpen": "Ampliar ↗",
-  "workflowShotsDisclaimer": "Vistas de la interfaz reconstruidas a partir del build de desarrollo facilitado. Los valores son ilustrativos; no son capturas de una sesión real de SketchUp.",
+  "workflowShotsDisclaimer": "Interfaz auténtica de Road Click renderizada a partir del HTML, CSS y recursos originales del plugin. La configuración es de ejemplo; no son capturas de una sesión de SketchUp en ejecución.",
   "workflowAfterKicker": "UNA VEZ LISTA LA CONFIGURACIÓN",
   "workflowAfterTitle": "Dibujar → Editar → Generar red.",
   "workflowAfterDesc": "Utiliza Dibujar para trazar tramos por puntos. Ajusta la red con Editar si es necesario y pulsa Generar red para crear la geometría configurada.",
