@@ -100,7 +100,7 @@ window.StructuraHomeLocales.de={
   "workflowShotTerrainTitle": "02 / Geländeauswahl",
   "workflowShotMarkingsTitle": "03 / Markierungen und Zeichen",
   "workflowShotOpen": "Vergrößern ↗",
-  "workflowShotsDisclaimer": "Aus dem bereitgestellten Entwicklungs-Build rekonstruierte UI-Vorschauen. Die Werte sind beispielhaft; es sind keine Aufnahmen einer echten SketchUp-Sitzung.",
+  "workflowShotsDisclaimer": "Authentische Road-Click-Oberfläche, gerendert aus dem originalen HTML, CSS und den Original-Assets des Plugins. Die Einstellungen sind Beispiele; es sind keine Screenshots aus einer laufenden SketchUp-Sitzung.",
   "workflowAfterKicker": "NACH DER KONFIGURATION",
   "workflowAfterTitle": "Zeichnen → Bearbeiten → Netz generieren.",
   "workflowAfterDesc": "Zeichne Straßensegmente durch Punkte. Passe das Netz bei Bedarf mit Bearbeiten an und starte anschließend Netz generieren, um die Geometrie zu erzeugen.",
