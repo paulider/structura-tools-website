@@ -292,3 +292,15 @@ img{display:block;max-width:100%}
   .workflow-visual-head h3{font-size:38px}
   .workflow-after h3{font-size:34px}
 }
+
+/* Road Click launch: editorial invitation to the SketchUp community */
+.community-preview{background:#fff;padding:116px 0 124px;border-top:1px solid #e8eef1}
+.community-inner{display:flex;flex-direction:column;align-items:center;text-align:center}
+.community-head{max-width:950px}
+.community-head h2{font-size:clamp(58px,8.5vw,120px);line-height:.98;font-weight:770;letter-spacing:-.08em;margin:19px auto 28px}
+.community-head p{max-width:760px;margin:0 auto;color:#607783;font-size:clamp(17px,1.7vw,21px);line-height:1.62}
+.community-actions{display:flex;justify-content:center;align-items:center;gap:15px;flex-wrap:wrap;margin-top:30px}
+.community-note{margin-top:42px;font-size:11px;color:#90a0a9;max-width:660px;line-height:1.55}
+.suite-item:not(.hero-product){border:1px solid #dfe9ed}
+.suite-item:not(.hero-product) .status{color:#607987}
+@media(max-width:770px){.community-preview{padding:80px 0 88px}.community-head h2{font-size:clamp(53px,10.5vw,75px)}}
