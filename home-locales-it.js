@@ -103,5 +103,10 @@ window.StructuraHomeLocales.it={
   "workflowShotsDisclaimer": "Anteprime dell'interfaccia ricostruite dal build di sviluppo fornito. I valori sono illustrativi; non si tratta di una sessione SketchUp registrata.",
   "workflowAfterKicker": "DOPO LA CONFIGURAZIONE",
   "workflowAfterTitle": "Disegna → Modifica → Genera rete.",
-  "workflowAfterDesc": "Usa Disegna per tracciare i segmenti per punti. Modifica la rete se necessario e scegli Genera rete per creare la geometria configurata."
+  "workflowAfterDesc": "Usa Disegna per tracciare i segmenti per punti. Modifica la rete se necessario e scegli Genera rete per creare la geometria configurata.",
+  "workflowStageTerrain": "01 / TERRENO",
+  "workflowStageRoad": "02 / TIPO DI STRADA",
+  "workflowStageJunctions": "03 / INCROCI",
+  "workflowStageMarkings": "04 / SEGNALETICA",
+  "workflowStageOptional": "05 / OPZIONALE"
 };
