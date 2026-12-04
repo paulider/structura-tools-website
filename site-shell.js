@@ -12,7 +12,7 @@
     header.innerHTML='<header class="site-nav"><div class="wrap site-nav-inner navin">'+
       '<a class="site-brand" href="/"><img src="/assets/structura-logo-final.png" alt="Structura Tools"><span>STRUCTURA<br>TOOLS</span></a>'+
       '<nav class="site-links" aria-label="Primary">'+navItems.map(([id,href,label])=>'<a href="'+href+'"'+(page===id?' aria-current="page"':'')+'>'+label+'</a>').join('')+'</nav>'+
-      '<a class="site-cta nav-launch" href="/road-click">Road Click — €59,40 Early Access</a>'+
+      '<a class="site-cta nav-launch" href="/road-click">Road Click · Pre-launch</a>'+
     '</div></header>';
   }
   if(footer){
@@ -21,7 +21,7 @@
         '<div><a class="footer-brand" href="/"><img src="/assets/structura-logo-final.png" alt=""><span>STRUCTURA TOOLS</span></a></div>'+
         '<div class="footer-col"><h4>Products</h4><a href="/floor-wall">Floor &amp; Wall</a><a href="/windows">Windows</a><a href="/doors">Doors</a><a href="/kitchen">Kitchen</a><a href="/road-click">Road Click</a><a href="/buildings">Buildings</a></div>'+
         '<div class="footer-col"><h4>Resources</h4><a href="/learn">Getting Started</a><a href="/tutorials">Tutorials</a><a href="/docs">Documentation</a><a href="/changelog">Changelog</a><a href="/support">Support</a></div>'+
-        '<div class="footer-col"><h4>Structura</h4><a href="/#about">About</a><a href="/products">Products</a><a href="https://structuratools.gumroad.com/" target="_blank" rel="noopener">Plugin Store</a></div>'+
+        '<div class="footer-col"><h4>Structura</h4><a href="/#about">About</a><a href="/products">Products</a><a href="/road-click">Road Click</a></div>'+
       '</div>'+
       '<div class="footer-bottom"><span>© 2026 Structura Tools</span><span>Barcelona · Firenze</span></div>'+
     '</div></footer>';
