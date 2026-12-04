@@ -114,5 +114,5 @@ window.StructuraHomeLocales.ca={
   "communityIntro": "Volem que Road Click es provi en projectes arquitectònics i urbans reals, no només en escenes de demostració. Els tutorials independents, la crítica constructiva i els terrenys difícils ens ajuden a decidir què millorar.",
   "communityButton": "Descobreix el flux de treball ↗",
   "communityRoadmap": "Què estem preparant →",
-  "communityNote": "El nostre objectiu és crear eines útils per a SketchUp, mostrar-les obertament i millorar-les amb experiències reals. No es pressuposa el suport de tercers."
+  "communityNote": "Compartim fluxos de treball reals, escoltem què falla i continuem millorant les eines amb les persones que les fan servir."
 };
