@@ -42,6 +42,11 @@
   if(canonicalTag) canonicalTag.href=canonical.href;
   const ogUrl=document.getElementById('og-url');
   if(ogUrl) ogUrl.setAttribute('content',canonical.href);
+  const ogTitle=document.getElementById('og-title');
+  if(ogTitle) ogTitle.setAttribute('content',document.title);
+  const ogDescription=document.getElementById('og-description');
+  const description=document.querySelector('meta[name="description"]');
+  if(ogDescription && description) ogDescription.setAttribute('content',description.getAttribute('content'));
 
   // Preserve the selected locale across navigation to the pre-existing product pages.
   // Never rewrite external links (YouTube, Gumroad), fragment jumps or mailto: links.
