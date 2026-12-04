@@ -1,151 +1,217 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Structura Tools — SketchUp plugins built for production</title>
-<meta name="description" content="Structura Tools is a suite of production-focused SketchUp plugins. Road Click creates roads on sloped terrain, resolves intersections and generates road markings with a fast visual workflow.">
-<link rel="icon" href="/assets/structura-logo-final.png">
-<link rel="stylesheet" href="/ecosystem.css">
-<link rel="stylesheet" href="/suite-home.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="canonical" id="canonical-link" href="https://www.structuratools.com/">
+  <link rel="alternate" hreflang="x-default" href="https://www.structuratools.com/">
+  <link rel="alternate" hreflang="en" href="https://www.structuratools.com/">
+  <link rel="alternate" hreflang="ca" href="https://www.structuratools.com/?lang=ca">
+  <link rel="alternate" hreflang="es" href="https://www.structuratools.com/?lang=es">
+  <link rel="alternate" hreflang="it" href="https://www.structuratools.com/?lang=it">
+  <link rel="alternate" hreflang="fr" href="https://www.structuratools.com/?lang=fr">
+  <link rel="alternate" hreflang="de" href="https://www.structuratools.com/?lang=de">
+  <link rel="alternate" hreflang="pt" href="https://www.structuratools.com/?lang=pt">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Structura Tools">
+  <meta property="og:url" id="og-url" content="https://www.structuratools.com/">
+  <meta property="og:title" id="og-title" content="Structura Tools — Road Click &amp; SketchUp Plugins">
+  <meta property="og:description" id="og-description" content="Discover Structura Tools for SketchUp. Road Click creates procedural roads on uneven terrain with intersections and road markings.">
+  <meta property="og:image" content="https://www.structuratools.com/assets/road-click-safe.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f5f8fa">
+  <title data-i18n="metaTitle">Structura Tools — Road Click &amp; SketchUp Plugins</title>
+  <meta name="description" data-i18n-content="metaDescription" content="Discover Structura Tools for SketchUp. Road Click creates procedural roads on uneven terrain with intersections and road markings. Explore the complete plugin suite.">
+  <link rel="icon" href="/assets/structura-logo-final.png">
+  <link rel="stylesheet" href="/home-apple.css">
 </head>
-<body class="suite-home" data-page="home">
-<div data-site-header></div>
-<main>
+<body>
 
-<section class="sh-hero">
-  <div class="wrap sh-hero-grid">
-    <div>
-      <div class="sh-badges"><span>Structura Suite for SketchUp</span><span>Road Click · Early Access</span><span>40% launch discount</span></div>
-      <h1 class="sh-title">ROAD CLICK<span>Roads that work with the terrain.</span></h1>
-      <p class="sh-lead">Create roads in SketchUp with a simple click-based workflow. Road Click builds connected streets, <strong>adapts the road to terrain with relief</strong>, resolves intersections and generates road markings without the usual manual modeling.</p>
-      <div class="sh-price"><strong>€59,40</strong><s>€99</s><span>Early Access · 40% OFF</span></div>
-      <div class="sh-actions">
-        <a class="sh-btn primary" href="/road-click">Explore Road Click →</a>
-        <a class="sh-btn secondary" href="#road-demo">Watch it in SketchUp</a>
+  <header class="site-nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/" aria-label="Structura Tools">
+        <img src="/assets/structura-logo-final.png" alt="">
+        <span>STRUCTURA<br>TOOLS</span>
+      </a>
+      <nav class="nav-center" data-i18n-aria-label="navSections" aria-label="Sections">
+        <a href="#discover" data-i18n="navDiscover">Discover</a>
+        <a href="#workflow" data-i18n="navWorkflow">How it works</a>
+        <a href="#suite" data-i18n="navPlugins">Our plugins</a>
+      </nav>
+      <label class="sr-only" for="site-language" data-i18n="languageLabel">Language</label>
+      <span class="locale-wrap"><select id="site-language" class="language-select" name="lang" data-i18n-aria-label="languageLabel" aria-label="Language">
+        <option value="en">EN</option><option value="ca">CAT</option><option value="es">ES</option><option value="it">IT</option><option value="fr">FR</option><option value="de">DE</option><option value="pt">PT</option>
+      </select></span>
+      <a class="nav-cta" href="https://structuratools.gumroad.com/l/uncfkv" target="_blank" rel="noopener noreferrer">Road Click <span>↗</span></a>
+      <button class="mobile-toggle" type="button" data-i18n-aria-label="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">☰</button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" data-i18n-aria-label="navSections" aria-label="Mobile sections">
+      <a href="#discover" data-i18n="navDiscover">Discover</a><a href="#workflow" data-i18n="navWorkflow">How it works</a><a href="#suite" data-i18n="navPlugins">Our plugins</a>
+      <a href="https://structuratools.gumroad.com/l/uncfkv" target="_blank" rel="noopener noreferrer" data-i18n="mobileRoadCTA">Get Road Click ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="wrap hero-inner">
+        <span class="eyebrow" data-i18n="heroKicker">Introducing Structura Road Click</span>
+        <h1>
+          <span data-i18n="heroLine1">Roads,</span>
+          <span><em data-i18n="heroLine2">reimagined.</em></span>
+        </h1>
+        <p class="intro" data-i18n="heroIntro">From a few clicks to an entire road network. Designed for real terrain, connected junctions and the details that complete every street.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#film"><span data-i18n="heroWatch">Watch the film</span> <span>▶</span></a>
+          <a class="btn text" href="#discover"><span data-i18n="heroDiscover">Discover Road Click</span> <span>↗</span></a>
+        </div>
+        <div class="hero-price"><strong>€59,40</strong><s>€99</s><small data-i18n="priceEarly">Early Access · 40% off</small></div>
+        <div class="hero-hint" data-i18n="heroHint">Made for SketchUp. Built for architectural production.</div>
       </div>
-      <span class="sh-note">Current launch focus of the Structura Suite.</span>
-    </div>
-    <div class="sh-media" id="road-demo">
-      <div class="sh-logo"><img src="/assets/road-click-safe.png" alt="Structura Road Click"></div>
-      <div class="sh-video">
-        <iframe src="https://www.youtube.com/embed/OkhdnBWKPgQ?rel=0&modestbranding=1" title="Structura Road Click — roads on terrain in SketchUp" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="eager"></iframe>
+    </section>
+
+    <section class="film-section" id="film" data-i18n-aria-label="filmLabel" aria-label="Road Click product demonstration">
+      <div class="film-wrap" id="film-wrap">
+        <div class="film" id="film-player">
+          <img class="poster" src="https://i.ytimg.com/vi/OkhdnBWKPgQ/maxresdefault.jpg" data-i18n-alt="filmPosterAlt" alt="Road Click video demonstration thumbnail" fetchpriority="high">
+          <div class="film-overlay">
+            <img src="/assets/road-click-safe.png" alt="Structura Road Click">
+            <b>Road Click</b>
+            <span data-i18n="filmOverlayLabel">Real product demonstration · SketchUp</span>
+          </div>
+          <button class="play" type="button" id="film-play" data-i18n="filmWatch" data-i18n-aria-label="filmPlayAria" aria-label="Play the Road Click product demonstration">Watch demo</button>
+        </div>
+        <div class="film-caption"><strong data-i18n="filmCaptionLeft">ROAD CLICK / IN SKETCHUP</strong><span data-i18n="filmCaptionRight">Actual product video. Not a conceptual render.</span></div>
       </div>
-      <div class="sh-video-caption"><b>Road Click in SketchUp</b><span>Terrain · intersections · road markings</span></div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<section class="sh-proof">
-  <div class="wrap sh-proof-grid">
-    <article><span>01 / TERRAIN</span><b>Roads on relief</b><p>Create roads on sloped and uneven terrain instead of limiting the workflow to flat scenes.</p></article>
-    <article><span>02 / ADAPT</span><b>Terrain-aware workflow</b><p>Generate the road while adapting the surrounding terrain to the road system.</p></article>
-    <article><span>03 / JUNCTIONS</span><b>Connected intersections</b><p>Resolve crossings and connected road nodes as part of the network.</p></article>
-    <article><span>04 / MARKINGS</span><b>Road markings</b><p>Add lines, crossings and directional markings without drawing them manually.</p></article>
-  </div>
-</section>
-
-<section class="sh-section">
-  <div class="wrap">
-    <div class="sh-head">
-      <div><div class="sh-kicker">Why Road Click</div><h2>The difficult part is not drawing a road. It is making it work on real terrain.</h2></div>
-      <p>Road Click is designed around the situations that make road modeling slow in SketchUp: uneven ground, continuous slopes, intersections, sidewalks and repeated road markings. The goal is to turn that complexity into a direct visual workflow.</p>
-    </div>
-
-    <div class="sh-terrain-grid">
-      <article class="sh-terrain-main">
-        <span>CORE DIFFERENTIATOR / TERRAIN</span>
-        <h3>Draw the route. Let Road Click solve the road against the terrain.</h3>
-        <p>Instead of flattening the whole context or rebuilding the ground manually, Road Click is built to generate road geometry in terrain with relief and adapt the terrain around the road system. This makes it useful for real architectural and urban-context scenes, not only flat diagrams.</p>
-      </article>
-      <div class="sh-terrain-side">
-        <article class="sh-feature"><span>INTERSECTIONS</span><h3>Crossings as part of the network</h3><p>Connected road segments are treated as a system, allowing intersections and junction conditions to be resolved coherently.</p></article>
-        <article class="sh-feature"><span>ROAD MARKINGS</span><h3>Detail without redrawing</h3><p>Generate lane lines, crossings and compatible road markings as part of the same workflow.</p></article>
+    <section class="section" id="discover">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <span class="eyebrow" data-i18n="featuresKicker">Less manual work. More possibilities.</span>
+          <h2 data-i18n-html="featuresHeading">The road is just<br>the beginning.</h2>
+          <p data-i18n="featuresIntro">Road Click brings complex road construction into a clearer, more direct SketchUp workflow. The focus is on the elements that normally take the longest to coordinate.</p>
+        </div>
+        <div class="feature-chapters">
+          <article class="chapter reveal">
+            <span class="chapter-number" data-i18n="terrainTag">01 / Terrain</span>
+            <h3 data-i18n="terrainHeading">Made for real ground.</h3>
+            <p data-i18n-html="terrainDesc">Designed to work with <strong>slopes, elevation changes and terrain adaptation</strong> rather than assuming every scene is flat.</p>
+          </article>
+          <article class="chapter reveal">
+            <span class="chapter-number" data-i18n="junctionTag">02 / Junctions</span>
+            <h3 data-i18n="junctionHeading">Every road connects.</h3>
+            <p data-i18n-html="junctionDesc">Create connected road networks, with <strong>intersections and crossings</strong> treated as part of a coherent system.</p>
+          </article>
+          <article class="chapter reveal">
+            <span class="chapter-number" data-i18n="markingTag">03 / Markings</span>
+            <h3 data-i18n="markingHeading">Details, without the repetition.</h3>
+            <p data-i18n-html="markingDesc">Bring in <strong>road lines, crossings and compatible urban elements</strong> as part of your street-building workflow.</p>
+          </article>
+        </div>
       </div>
+    </section>
+
+    <section class="inset-section" id="workflow">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <span class="eyebrow light" data-i18n="workflowKicker">Made to feel effortless</span>
+          <h2 data-i18n-html="workflowHeading">Less clicking around.<br>More creating.</h2>
+          <p data-i18n="workflowIntro">A guided workflow keeps attention on the design, with procedural generation handling the repetitive work underneath.</p>
+        </div>
+        <div class="workflow-band">
+          <article class="reveal"><span class="n">01</span><h3 data-i18n="stepChoose">Choose</h3><p data-i18n="stepChooseDesc">Define the road type, width and configuration.</p></article>
+          <article class="reveal"><span class="n">02</span><h3 data-i18n="stepDraw">Draw</h3><p data-i18n="stepDrawDesc">Set the route directly in the SketchUp model.</p></article>
+          <article class="reveal"><span class="n">03</span><h3 data-i18n="stepGenerate">Generate</h3><p data-i18n="stepGenerateDesc">Build the roadway and its connected geometry.</p></article>
+          <article class="reveal"><span class="n">04</span><h3 data-i18n="stepDetail">Detail</h3><p data-i18n="stepDetailDesc">Finish the network with markings and urban assets.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="suite" id="suite">
+      <div class="wrap">
+        <div class="suite-intro reveal">
+          <div><span class="eyebrow" data-i18n="suiteKicker">The Structura ecosystem</span><h2 data-i18n-html="suiteHeading">One suite.<br>More to create.</h2></div>
+          <p data-i18n="suiteIntro">Road Click leads our current launch. The other Structura plugins bring the same visual and procedural approach to architecture and interiors.</p>
+        </div>
+        <div class="suite-rail" id="suite-rail" role="region" data-i18n-aria-label="suiteRegion" aria-label="Structura plugin lineup" tabindex="0">
+          <a class="suite-item hero-product" href="/road-click">
+            <span class="status" data-i18n="statusRoad">Early Access · €59,40</span>
+            <img src="/assets/road-click-safe.png" alt="Structura Road Click">
+            <h3>Road Click</h3>
+            <p data-i18n="summaryRoadClick">Terrain, junctions, road markings and infrastructure.</p>
+            <span class="more" data-i18n="moreRoadClick">Explore Road Click ↗</span>
+          </a>
+          <a class="suite-item" href="/windows">
+            <span class="status" data-i18n="statusWindows">Early Access</span>
+            <img src="/assets/structura-windows-logo-official.png" alt="Structura Windows">
+            <h3>Windows</h3>
+            <p data-i18n="summaryWindows">Procedural window systems, hardware and materials.</p>
+            <span class="more" data-i18n="moreWindows">Explore Windows ↗</span>
+          </a>
+          <a class="suite-item" href="/floor-wall">
+            <span class="status" data-i18n="statusFree">Free</span>
+            <img src="/assets/floor-wall-logo-current.png" alt="Structura Floor & Wall">
+            <h3>Floor &amp; Wall</h3>
+            <p data-i18n="summaryFloorWall">Patterns, real geometry and controlled surfaces.</p>
+            <span class="more" data-i18n="moreFloorWall">Explore Floor & Wall ↗</span>
+          </a>
+          <a class="suite-item" href="/doors">
+            <span class="status" data-i18n="statusDevelopment">In development</span>
+            <img src="/assets/structura-doors-logo-official.png" alt="Structura Doors">
+            <h3>Doors</h3>
+            <p data-i18n="summaryDoors">Parametric architectural door systems.</p>
+            <span class="more" data-i18n="moreDoors">Discover Doors ↗</span>
+          </a>
+          <a class="suite-item" href="/kitchen">
+            <span class="status" data-i18n="statusDevelopment">In development</span>
+            <img src="/assets/structura-kitchen-logo-official.png" alt="Structura Kitchen">
+            <h3>Kitchen</h3>
+            <p data-i18n="summaryKitchen">Kitchen layouts, modules and appliance workflows.</p>
+            <span class="more" data-i18n="moreKitchen">Discover Kitchen ↗</span>
+          </a>
+          <a class="suite-item" href="/buildings">
+            <span class="status" data-i18n="statusDevelopment">In development</span>
+            <img src="/assets/buildings-safe.png" alt="Structura Buildings">
+            <h3>Buildings</h3>
+            <p data-i18n="summaryBuildings">Procedural buildings from footprints and styles.</p>
+            <span class="more" data-i18n="moreBuildings">Discover Buildings ↗</span>
+          </a>
+        </div>
+        <div class="suite-controls">
+          <button type="button" id="suite-prev" data-i18n-aria-label="suitePrevious" aria-label="Previous plugin">←</button>
+          <button type="button" id="suite-next" data-i18n-aria-label="suiteNext" aria-label="Next plugin">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="purchase">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <span class="eyebrow" data-i18n="purchaseKicker">Road Click / Early Access</span>
+          <h2 data-i18n-html="purchaseHeading">Ready to build<br>something bigger?</h2>
+          <p data-i18n="purchaseIntro">Start with Road Click and bring a more streamlined road workflow into SketchUp.</p>
+        </div>
+        <div class="price"><strong>€59,40</strong><s>€99</s><span data-i18n="purchaseDiscount">40% launch discount</span></div>
+        <a class="btn dark" href="https://structuratools.gumroad.com/l/uncfkv" target="_blank" rel="noopener noreferrer"><span data-i18n="purchaseButton">Get Road Click on Gumroad</span> <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div><strong>STRUCTURA TOOLS</strong><div style="margin-top:13px"><small>Barcelona · Firenze · © 2026</small></div></div>
+      <nav data-i18n-aria-label="footerNav" aria-label="Footer"><a href="/products" data-i18n="navProducts">Products</a><a href="/suite" data-i18n="navSuite">Suite</a><a href="/learn" data-i18n="navLearn">Learn</a><a href="/support" data-i18n="navSupport">Support</a></nav>
     </div>
-  </div>
-</section>
-
-<section class="sh-section dark">
-  <div class="wrap">
-    <div class="sh-head">
-      <div><div class="sh-kicker">Simple workflow</div><h2>From a few clicks to a complete road system.</h2></div>
-      <p>The product should feel simple even when the geometry underneath is not. Road Click keeps the interaction focused on the route and the road configuration.</p>
-    </div>
-    <div class="sh-workflow">
-      <article class="sh-step"><span>01</span><h3>Choose the road</h3><p>Define the road type, width, lanes, sidewalks and main parameters.</p></article>
-      <article class="sh-step"><span>02</span><h3>Click the route</h3><p>Draw the road path directly in the SketchUp model.</p></article>
-      <article class="sh-step"><span>03</span><h3>Adapt to terrain</h3><p>Generate the road over relief and resolve the terrain around the road system.</p></article>
-      <article class="sh-step"><span>04</span><h3>Connect and detail</h3><p>Resolve intersections and add road markings and urban infrastructure.</p></article>
-    </div>
-  </div>
-</section>
-
-<section class="sh-section soft">
-  <div class="wrap">
-    <div class="sh-head">
-      <div><div class="sh-kicker">Structura Suite</div><h2>One family of production tools for SketchUp.</h2></div>
-      <p>Road Click is the current launch focus, but it is part of a broader suite built around the same principles: visual workflows, procedural generation, editable systems and production-ready geometry.</p>
-    </div>
-
-    <div class="sh-suite-grid">
-      <article class="sh-product road">
-        <span class="status">Early Access · €59,40</span>
-        <img src="/assets/road-click-safe.png" alt="Structura Road Click">
-        <h3>Road Click</h3>
-        <p>Procedural roads for real terrain: relief adaptation, intersections, sidewalks, road markings and urban infrastructure.</p>
-        <a href="/road-click">Explore Road Click →</a>
-      </article>
-
-      <article class="sh-product">
-        <span class="status">Free</span>
-        <img src="/assets/floor-wall-logo-current.png" alt="Structura Floor & Wall">
-        <h3>Floor &amp; Wall</h3>
-        <p>Procedural floors and wall coverings with real geometry, clipping and controlled materials.</p>
-        <a href="/floor-wall">Explore Floor &amp; Wall →</a>
-      </article>
-
-      <article class="sh-product">
-        <span class="status">Available</span>
-        <img src="/assets/structura-windows-logo-official.png" alt="Structura Windows">
-        <h3>Windows</h3>
-        <p>Complete procedural window systems with openings, frames, hardware and materials.</p>
-        <a href="/windows">Explore Windows →</a>
-      </article>
-
-      <article class="sh-product">
-        <span class="status">In development</span>
-        <img src="/assets/structura-doors-logo-official.png" alt="Structura Doors">
-        <h3>Doors</h3>
-        <p>Procedural architectural doors using the same Structura product logic.</p>
-        <a href="/doors">Discover Doors →</a>
-      </article>
-
-      <article class="sh-product">
-        <span class="status">In development</span>
-        <img src="/assets/structura-kitchen-logo-official.png" alt="Structura Kitchen">
-        <h3>Kitchen</h3>
-        <p>Parametric cabinetry, modules, appliances and editable kitchen runs for SketchUp interiors.</p>
-        <a href="/kitchen">Preview Kitchen →</a>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="sh-final">
-  <div class="wrap">
-    <div class="sh-final-card">
-      <div><div class="sh-kicker">Road Click Early Access</div><h2>Build the road. Keep the terrain.</h2><p>Early Access €59,40 · Regular price €99 · 40% launch discount.</p></div>
-      <a class="sh-btn primary" href="https://structuratools.gumroad.com/l/uncfkv" target="_blank" rel="noopener">Get Road Click →</a>
-    </div>
-  </div>
-</section>
-
-</main>
-<div data-site-footer></div>
-<script src="/site-shell.js" defer></script>
-<script src="/site-i18n.js" defer></script>
-<script src="/site-i18n-nav-fix.js" defer></script>
-<script src="/ecosystem-i18n.js" defer></script>
+  </footer>
+  <script src="/home-apple.js" defer></script>
+  <script src="/home-locales-ca.js" defer></script>
+  <script src="/home-locales-es.js" defer></script>
+  <script src="/home-locales-it.js" defer></script>
+  <script src="/home-locales-fr.js" defer></script>
+  <script src="/home-locales-de.js" defer></script>
+  <script src="/home-locales-pt.js" defer></script>
+  <script src="/home-apple-i18n.js" defer></script>
+  <script src="/site-metrics.js" defer></script>
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </body>
 </html>
