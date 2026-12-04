@@ -103,5 +103,10 @@ window.StructuraHomeLocales.es={
   "workflowShotsDisclaimer": "Vistas de la interfaz reconstruidas a partir del build de desarrollo facilitado. Los valores son ilustrativos; no son capturas de una sesión real de SketchUp.",
   "workflowAfterKicker": "UNA VEZ LISTA LA CONFIGURACIÓN",
   "workflowAfterTitle": "Dibujar → Editar → Generar red.",
-  "workflowAfterDesc": "Utiliza Dibujar para trazar tramos por puntos. Ajusta la red con Editar si es necesario y pulsa Generar red para crear la geometría configurada."
+  "workflowAfterDesc": "Utiliza Dibujar para trazar tramos por puntos. Ajusta la red con Editar si es necesario y pulsa Generar red para crear la geometría configurada.",
+  "workflowStageTerrain": "01 / TERRENO",
+  "workflowStageRoad": "02 / TIPO DE VÍA",
+  "workflowStageJunctions": "03 / CRUCES",
+  "workflowStageMarkings": "04 / MARCAS",
+  "workflowStageOptional": "05 / OPCIONAL"
 };
