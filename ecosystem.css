@@ -214,3 +214,8 @@ linear-gradient(135deg,#02131d 0%,#05293b 56%,#07455a 100%);color:#fff}
   .section{padding:68px 0}.product-mosaic{grid-template-columns:1fr}.product-mosaic>.product-card:nth-child(n){grid-column:auto;grid-row:auto}.product-card.featured{grid-column:auto}.pillar-grid,.workflow-strip,.workflow-proof,.future-grid,.advanced-grid,.resource-grid,.catalog-grid,.detail-grid,.link-list{grid-template-columns:1fr}
   .spotlight{gap:34px}.spotlight-visual{min-height:340px}.spotlight-copy ul{grid-template-columns:1fr}.final-cta-card{display:block;padding:36px 28px}.final-cta-card .btn-primary{margin-top:24px}.footer-grid{grid-template-columns:1fr 1fr}.footer-bottom{display:block}.inner-hero{padding:68px 0 58px}.inner-visual{min-height:330px}.compat-row{grid-template-columns:1fr;gap:6px}
 }
+
+
+/* Brand marks: a permanent white plate keeps fine linework legible. */
+.site-brand img{background:#fff;border-radius:11px;padding:4px;box-shadow:0 2px 8px rgba(0,20,30,.1)}
+.catalog-card img[src*="road-click-safe.png"]{background:#fff;border-radius:16px;padding:10px}
