@@ -100,7 +100,7 @@ window.StructuraHomeLocales.ca={
   "workflowShotTerrainTitle": "02 / Selecció de terreny",
   "workflowShotMarkingsTitle": "03 / Marques i senyals",
   "workflowShotOpen": "Amplia ↗",
-  "workflowShotsDisclaimer": "Previsualitzacions de la interfície reconstruïdes a partir del build de desenvolupament facilitat. Els valors són il·lustratius; no és una sessió gravada de SketchUp.",
+  "workflowShotsDisclaimer": "Interfície autèntica de Road Click renderitzada a partir de l'HTML, CSS i assets originals del plugin. La configuració és d'exemple; no són captures d'una sessió de SketchUp en execució.",
   "workflowAfterKicker": "QUAN LA CONFIGURACIÓ ESTIGUI LLESTA",
   "workflowAfterTitle": "Dibuixa → Edita → Genera la xarxa.",
   "workflowAfterDesc": "Amb Dibuixa, marca els trams de carretera per punts. Si cal, modifica la xarxa amb Edita i després prem Genera la xarxa per crear la geometria configurada.",
