@@ -91,13 +91,11 @@ window.StructuraHomeLocales.ca={
   "workflowExtraDesc": "Quan calgui, incorpora ponts o rotondes a la xarxa.",
   "workflowShotsKicker": "DINS DE ROAD CLICK",
   "workflowShotsTitle": "Una interfície guiada, sense menús interminables.",
-  "workflowShotsIntro": "Tres vistes dels menús del plugin: el panell de cinc etapes, la selecció de terreny i les marques viàries.",
+  "workflowShotsIntro": "Tres vistes originals de la interfície de Road Click: el panell de cinc etapes, la galeria de semàfors i els controls de marques viàries.",
   "workflowShotsAria": "Vistes de la interfície de Road Click",
   "workflowShotMainAlt": "Obre el panell de configuració guiada de Road Click",
-  "workflowShotTerrainAlt": "Obre el menú de selecció de terreny de Road Click",
   "workflowShotMarkingsAlt": "Obre el menú de marques viàries de Road Click",
   "workflowShotMainTitle": "01 / Configuració guiada",
-  "workflowShotTerrainTitle": "02 / Selecció de terreny",
   "workflowShotMarkingsTitle": "03 / Marques i senyals",
   "workflowShotOpen": "Amplia ↗",
   "workflowShotsDisclaimer": "Interfície autèntica de Road Click renderitzada a partir de l'HTML, CSS i assets originals del plugin. La configuració és d'exemple; no són captures d'una sessió de SketchUp en execució.",
@@ -108,5 +106,7 @@ window.StructuraHomeLocales.ca={
   "workflowStageRoad": "02 / TIPUS DE VIA",
   "workflowStageJunctions": "03 / CRUÏLLES",
   "workflowStageMarkings": "04 / MARQUES",
-  "workflowStageOptional": "05 / OPCIONAL"
+  "workflowStageOptional": "05 / OPCIONAL",
+  "workflowShotSignalsAlt": "Obre la galeria de models de semàfors de Road Click",
+  "workflowShotSignalsTitle": "02 / Semàfors"
 };
