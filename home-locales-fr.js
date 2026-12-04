@@ -103,5 +103,10 @@ window.StructuraHomeLocales.fr={
   "workflowShotsDisclaimer": "Aperçus de l'interface reconstruits à partir de la version de développement fournie. Les valeurs sont illustratives ; il ne s'agit pas d'une session SketchUp enregistrée.",
   "workflowAfterKicker": "UNE FOIS LA CONFIGURATION TERMINÉE",
   "workflowAfterTitle": "Tracer → Modifier → Générer le réseau.",
-  "workflowAfterDesc": "Utilisez Tracer pour définir les segments par points. Modifiez le réseau si nécessaire, puis lancez Générer le réseau pour créer la géométrie configurée."
+  "workflowAfterDesc": "Utilisez Tracer pour définir les segments par points. Modifiez le réseau si nécessaire, puis lancez Générer le réseau pour créer la géométrie configurée.",
+  "workflowStageTerrain": "01 / TERRAIN",
+  "workflowStageRoad": "02 / TYPE DE ROUTE",
+  "workflowStageJunctions": "03 / CARREFOURS",
+  "workflowStageMarkings": "04 / MARQUAGES",
+  "workflowStageOptional": "05 / FACULTATIF"
 };
