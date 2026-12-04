@@ -91,13 +91,11 @@ window.StructuraHomeLocales.de={
   "workflowExtraDesc": "Ergänze bei Bedarf Brücken oder Kreisverkehre.",
   "workflowShotsKicker": "ROAD CLICK VON INNEN",
   "workflowShotsTitle": "Geführte Bedienung statt verschachtelter Menüs.",
-  "workflowShotsIntro": "Drei Ansichten der Plugin-Menüs: die fünf Schritte, die Geländeauswahl und die Markierungseinstellungen.",
+  "workflowShotsIntro": "Drei Originalansichten der Road-Click-Oberfläche: das Fünf-Schritte-Panel, die Ampelmodell-Galerie und die Einstellungen für Fahrbahnmarkierungen.",
   "workflowShotsAria": "Vorschau der Road-Click-Benutzeroberfläche",
   "workflowShotMainAlt": "Road-Click-Panel mit geführter Konfiguration öffnen",
-  "workflowShotTerrainAlt": "Road-Click-Menü zur Geländeauswahl öffnen",
   "workflowShotMarkingsAlt": "Road-Click-Menü für Fahrbahnmarkierungen öffnen",
   "workflowShotMainTitle": "01 / Geführte Einrichtung",
-  "workflowShotTerrainTitle": "02 / Geländeauswahl",
   "workflowShotMarkingsTitle": "03 / Markierungen und Zeichen",
   "workflowShotOpen": "Vergrößern ↗",
   "workflowShotsDisclaimer": "Authentische Road-Click-Oberfläche, gerendert aus dem originalen HTML, CSS und den Original-Assets des Plugins. Die Einstellungen sind Beispiele; es sind keine Screenshots aus einer laufenden SketchUp-Sitzung.",
@@ -108,5 +106,7 @@ window.StructuraHomeLocales.de={
   "workflowStageRoad": "02 / STRASSENTYP",
   "workflowStageJunctions": "03 / KREUZUNGEN",
   "workflowStageMarkings": "04 / MARKIERUNGEN",
-  "workflowStageOptional": "05 / OPTIONAL"
+  "workflowStageOptional": "05 / OPTIONAL",
+  "workflowShotSignalsAlt": "Die Road-Click-Galerie der Ampelmodelle öffnen",
+  "workflowShotSignalsTitle": "02 / Ampeln"
 };
