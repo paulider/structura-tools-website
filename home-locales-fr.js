@@ -91,13 +91,11 @@ window.StructuraHomeLocales.fr={
   "workflowExtraDesc": "Si nécessaire, intégrez des ponts ou des ronds-points au réseau.",
   "workflowShotsKicker": "DANS ROAD CLICK",
   "workflowShotsTitle": "Une interface guidée, sans menus compliqués.",
-  "workflowShotsIntro": "Trois vues des menus du plugin : configuration en cinq étapes, choix du terrain et commandes de marquage.",
+  "workflowShotsIntro": "Trois vues de l'interface d'origine de Road Click : le panneau en cinq étapes, la galerie de feux de circulation et les réglages des marquages routiers.",
   "workflowShotsAria": "Aperçus de l'interface Road Click",
   "workflowShotMainAlt": "Ouvrir le panneau de configuration guidée de Road Click",
-  "workflowShotTerrainAlt": "Ouvrir le menu de sélection du terrain de Road Click",
   "workflowShotMarkingsAlt": "Ouvrir le menu des marquages routiers de Road Click",
   "workflowShotMainTitle": "01 / Configuration guidée",
-  "workflowShotTerrainTitle": "02 / Choix du terrain",
   "workflowShotMarkingsTitle": "03 / Marquages et panneaux",
   "workflowShotOpen": "Agrandir ↗",
   "workflowShotsDisclaimer": "Interface authentique de Road Click produite avec les fichiers HTML, CSS et ressources d'origine du plugin. Les réglages sont illustratifs ; il ne s'agit pas de captures d'une session SketchUp en cours.",
@@ -108,5 +106,7 @@ window.StructuraHomeLocales.fr={
   "workflowStageRoad": "02 / TYPE DE ROUTE",
   "workflowStageJunctions": "03 / CARREFOURS",
   "workflowStageMarkings": "04 / MARQUAGES",
-  "workflowStageOptional": "05 / FACULTATIF"
+  "workflowStageOptional": "05 / FACULTATIF",
+  "workflowShotSignalsAlt": "Ouvrir la galerie des modèles de feux de circulation Road Click",
+  "workflowShotSignalsTitle": "02 / Feux de circulation"
 };
