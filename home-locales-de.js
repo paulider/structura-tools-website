@@ -103,5 +103,10 @@ window.StructuraHomeLocales.de={
   "workflowShotsDisclaimer": "Aus dem bereitgestellten Entwicklungs-Build rekonstruierte UI-Vorschauen. Die Werte sind beispielhaft; es sind keine Aufnahmen einer echten SketchUp-Sitzung.",
   "workflowAfterKicker": "NACH DER KONFIGURATION",
   "workflowAfterTitle": "Zeichnen → Bearbeiten → Netz generieren.",
-  "workflowAfterDesc": "Zeichne Straßensegmente durch Punkte. Passe das Netz bei Bedarf mit Bearbeiten an und starte anschließend Netz generieren, um die Geometrie zu erzeugen."
+  "workflowAfterDesc": "Zeichne Straßensegmente durch Punkte. Passe das Netz bei Bedarf mit Bearbeiten an und starte anschließend Netz generieren, um die Geometrie zu erzeugen.",
+  "workflowStageTerrain": "01 / GELÄNDE",
+  "workflowStageRoad": "02 / STRASSENTYP",
+  "workflowStageJunctions": "03 / KREUZUNGEN",
+  "workflowStageMarkings": "04 / MARKIERUNGEN",
+  "workflowStageOptional": "05 / OPTIONAL"
 };
