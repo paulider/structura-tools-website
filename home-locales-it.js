@@ -114,5 +114,5 @@ window.StructuraHomeLocales.it={
   "communityIntro": "Vogliamo che Road Click venga provato su progetti architettonici e urbani reali, non solo su scene dimostrative. Tutorial indipendenti, critiche costruttive e terreni difficili ci aiutano a migliorarlo.",
   "communityButton": "Esplora il workflow reale ↗",
   "communityRoadmap": "Scopri cosa arriverà →",
-  "communityNote": "Il nostro obiettivo è creare strumenti utili per SketchUp, mostrarli apertamente e migliorarli grazie a esperienze reali. Non è implicita alcuna approvazione da parte di terzi."
+  "communityNote": "Condividiamo workflow reali, ascoltiamo cosa non funziona e continuiamo a migliorare gli strumenti insieme a chi li utilizza."
 };
