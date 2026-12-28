@@ -15,13 +15,13 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Structura Tools">
   <meta property="og:url" id="og-url" content="https://www.structuratools.com/">
-  <meta property="og:title" id="og-title" content="Structura Tools — Road Click &amp; SketchUp Plugins">
+  <meta property="og:title" id="og-title" content="Structura Tools — Road Click for SketchUp">
   <meta property="og:description" id="og-description" content="Discover Structura Tools for SketchUp. Road Click creates procedural roads on uneven terrain with intersections and road markings.">
   <meta property="og:image" content="https://www.structuratools.com/assets/road-click-safe.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#f5f8fa">
-  <title data-i18n="metaTitle">Structura Tools — Road Click &amp; SketchUp Plugins</title>
-  <meta name="description" data-i18n-content="metaDescription" content="Discover Structura Tools for SketchUp. Road Click creates procedural roads on uneven terrain with intersections and road markings. Explore the complete plugin suite.">
+  <title>Structura Tools — Road Click for SketchUp</title>
+  <meta name="description" content="Discover Road Click for SketchUp: editable road networks, intersections, markings and terrain. 0.9 Early Access coming soon.">
   <link rel="icon" href="/assets/structura-logo-final.png">
   <link rel="stylesheet" href="/home-apple.css">
 </head>
@@ -36,7 +36,7 @@
       <nav class="nav-center" data-i18n-aria-label="navSections" aria-label="Sections">
         <a href="#discover" data-i18n="navDiscover">Discover</a>
         <a href="#workflow" data-i18n="navWorkflow">How it works</a>
-        <a href="#suite" data-i18n="navPlugins">Our plugins</a>
+        <a href="/road-click#manuals" data-manual-nav>Manuals</a>
       </nav>
       <label class="sr-only" for="site-language" data-i18n="languageLabel">Language</label>
       <span class="locale-wrap"><select id="site-language" class="language-select" name="lang" data-i18n-aria-label="languageLabel" aria-label="Language">
@@ -46,7 +46,7 @@
       <button class="mobile-toggle" type="button" data-i18n-aria-label="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">☰</button>
     </div>
     <nav class="mobile-nav" id="mobile-nav" data-i18n-aria-label="navSections" aria-label="Mobile sections">
-      <a href="#discover" data-i18n="navDiscover">Discover</a><a href="#workflow" data-i18n="navWorkflow">How it works</a><a href="#suite" data-i18n="navPlugins">Our plugins</a>
+      <a href="#discover" data-i18n="navDiscover">Discover</a><a href="#workflow" data-i18n="navWorkflow">How it works</a><a href="/road-click#manuals" data-manual-nav>Manuals</a>
       <a href="/road-click" data-i18n="mobileRoadCTA">Explore Road Click ↗</a>
     </nav>
   </header>
@@ -163,66 +163,9 @@
         </div>
         <div class="community-actions">
           <a class="btn dark" href="/road-click" data-i18n="communityButton">Explore the real workflow ↗</a>
-          <a class="btn text" href="#suite" data-i18n="communityRoadmap">See what is coming →</a>
+          <a class="btn text" href="/road-click#tutorials" data-tutorial-nav>Explore the tutorials</a>
         </div>
         <p class="community-note" data-i18n="communityNote">We share real workflows, listen to what fails and keep improving the tools alongside the people who use them.</p>
-      </div>
-    </section>
-
-    <section class="suite" id="suite">
-      <div class="wrap">
-        <div class="suite-intro reveal">
-          <div><span class="eyebrow" data-i18n="suiteKicker">What we are building next</span><h2 data-i18n-html="suiteHeading">Road Click first.<br>More tools ahead.</h2></div>
-          <p data-i18n="suiteIntro">Road Click is our pre-launch focus. Windows, Floor & Wall, Doors, Kitchen and Buildings form our development roadmap. None of these products is currently available to buy.</p>
-        </div>
-        <div class="suite-rail" id="suite-rail" role="region" data-i18n-aria-label="suiteRegion" aria-label="Structura plugin lineup" tabindex="0">
-          <a class="suite-item hero-product" href="/road-click">
-            <span class="status" data-i18n="statusRoad">Pre-launch · €99 planned</span>
-            <img src="/assets/road-click-safe.png" alt="Structura Road Click">
-            <h3>Road Click</h3>
-            <p data-i18n="summaryRoadClick">Terrain, junctions, road markings and infrastructure.</p>
-            <span class="more" data-i18n="moreRoadClick">Explore Road Click ↗</span>
-          </a>
-          <a class="suite-item" href="/windows">
-            <span class="status" data-i18n="statusWindows">In development</span>
-            <img src="/assets/structura-windows-logo-official.png" alt="Structura Windows">
-            <h3>Windows</h3>
-            <p data-i18n="summaryWindows">Procedural window systems, hardware and materials.</p>
-            <span class="more" data-i18n="moreWindows">Preview Windows ↗</span>
-          </a>
-          <a class="suite-item" href="/floor-wall">
-            <span class="status" data-i18n="statusFree">In development</span>
-            <img src="/assets/floor-wall-logo-current.png" alt="Structura Floor & Wall">
-            <h3>Floor &amp; Wall</h3>
-            <p data-i18n="summaryFloorWall">Patterns, real geometry and controlled surfaces.</p>
-            <span class="more" data-i18n="moreFloorWall">Preview Floor & Wall ↗</span>
-          </a>
-          <a class="suite-item" href="/doors">
-            <span class="status" data-i18n="statusDevelopment">In development</span>
-            <img src="/assets/structura-doors-logo-official.png" alt="Structura Doors">
-            <h3>Doors</h3>
-            <p data-i18n="summaryDoors">Parametric architectural door systems.</p>
-            <span class="more" data-i18n="moreDoors">Discover Doors ↗</span>
-          </a>
-          <a class="suite-item" href="/kitchen">
-            <span class="status" data-i18n="statusDevelopment">In development</span>
-            <img src="/assets/structura-kitchen-logo-official.png" alt="Structura Kitchen">
-            <h3>Kitchen</h3>
-            <p data-i18n="summaryKitchen">Kitchen layouts, modules and appliance workflows.</p>
-            <span class="more" data-i18n="moreKitchen">Discover Kitchen ↗</span>
-          </a>
-          <a class="suite-item" href="/buildings">
-            <span class="status" data-i18n="statusDevelopment">In development</span>
-            <img src="/assets/buildings-safe.png" alt="Structura Buildings">
-            <h3>Buildings</h3>
-            <p data-i18n="summaryBuildings">Procedural buildings from footprints and styles.</p>
-            <span class="more" data-i18n="moreBuildings">Discover Buildings ↗</span>
-          </a>
-        </div>
-        <div class="suite-controls">
-          <button type="button" id="suite-prev" data-i18n-aria-label="suitePrevious" aria-label="Previous plugin">←</button>
-          <button type="button" id="suite-next" data-i18n-aria-label="suiteNext" aria-label="Next plugin">→</button>
-        </div>
       </div>
     </section>
 
@@ -242,7 +185,7 @@
   <footer class="footer">
     <div class="wrap footer-inner">
       <div><strong>STRUCTURA TOOLS</strong><div style="margin-top:13px"><small>Barcelona · Firenze · © 2026</small></div></div>
-      <nav data-i18n-aria-label="footerNav" aria-label="Footer"><a href="/products" data-i18n="navProducts">Products</a><a href="/suite" data-i18n="navSuite">Suite</a><a href="/learn" data-i18n="navLearn">Learn</a><a href="/support" data-i18n="navSupport">Support</a></nav>
+      <nav data-i18n-aria-label="footerNav" aria-label="Footer"><a href="/road-click">Road Click</a><a href="/road-click#tutorials" data-tutorial-nav>Explore the tutorials</a><a href="/road-click#manuals" data-manual-nav>Manuals</a><a href="/support" data-i18n="navSupport">Support</a></nav>
     </div>
   </footer>
   <script src="/home-apple.js" defer></script>
@@ -255,5 +198,5 @@
   <script src="/home-apple-i18n.js" defer></script>
   <script src="/site-metrics.js" defer></script>
   <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
-</body>
+<script>(()=>{const t={"en":{"manual":"Manuals","tutorial":"Explore the tutorials"},"ca":{"manual":"Manuals","tutorial":"Explora els tutorials"},"es":{"manual":"Manuales","tutorial":"Explora los tutoriales"},"fr":{"manual":"Manuels","tutorial":"Explorer les tutoriels"},"de":{"manual":"Handbücher","tutorial":"Tutorials entdecken"},"it":{"manual":"Manuali","tutorial":"Esplora i tutorial"},"pt":{"manual":"Manuais","tutorial":"Explorar os tutoriais"}}[(new URLSearchParams(location.search).get("lang")||"en").toLowerCase()];if(t){document.querySelectorAll("[data-manual-nav]").forEach(x=>x.textContent=t.manual);document.querySelectorAll("[data-tutorial-nav]").forEach(x=>x.textContent=t.tutorial);}})();</script></body>
 </html>
