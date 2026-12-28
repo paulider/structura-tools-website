@@ -3,9 +3,9 @@
   const header=document.querySelector('[data-site-header]');
   const footer=document.querySelector('[data-site-footer]');
   const navItems=[
-    ['products','/products','Products'],
-    ['suite','/suite','Suite'],
-    ['learn','/learn','Learn'],
+    ['products','/road-click','Road Click'],
+    ['learn','/road-click#tutorials','Learn'],
+    ['docs','/road-click#manuals','Documentation'],
     ['support','/support','Support']
   ];
   if(header){
@@ -19,9 +19,9 @@
     footer.innerHTML='<footer class="site-footer"><div class="wrap">'+
       '<div class="footer-grid">'+
         '<div><a class="footer-brand" href="/"><img src="/assets/structura-logo-final.png" alt=""><span>STRUCTURA TOOLS</span></a></div>'+
-        '<div class="footer-col"><h4>Products</h4><a href="/floor-wall">Floor &amp; Wall</a><a href="/windows">Windows</a><a href="/doors">Doors</a><a href="/kitchen">Kitchen</a><a href="/road-click">Road Click</a><a href="/buildings">Buildings</a></div>'+
-        '<div class="footer-col"><h4>Resources</h4><a href="/learn">Getting Started</a><a href="/tutorials">Tutorials</a><a href="/docs">Documentation</a><a href="/changelog">Changelog</a><a href="/support">Support</a></div>'+
-        '<div class="footer-col"><h4>Structura</h4><a href="/#about">About</a><a href="/products">Products</a><a href="/road-click">Road Click</a></div>'+
+        '<div class="footer-col"><h4>Road Click</h4><a href="/road-click">Road Click</a><a href="/road-click#workflow">Workflow</a></div>'+
+        '<div class="footer-col"><h4>Resources</h4><a href="/road-click#tutorials">Learn</a><a href="/road-click#manuals">Documentation</a><a href="/changelog">Changelog</a><a href="/support">Support</a></div>'+
+        '<div class="footer-col"><h4>Structura</h4><a href="/#about">About</a><a href="/road-click">Road Click</a></div>'+
       '</div>'+
       '<div class="footer-bottom"><span>© 2026 Structura Tools</span><span>Barcelona · Firenze</span></div>'+
     '</div></footer>';
