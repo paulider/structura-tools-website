@@ -12,7 +12,7 @@
     header.innerHTML='<header class="site-nav"><div class="wrap site-nav-inner navin">'+
       '<a class="site-brand" href="/"><img src="/assets/structura-logo-final.png" alt="Structura Tools"><span>STRUCTURA<br>TOOLS</span></a>'+
       '<nav class="site-links" aria-label="Primary">'+navItems.map(([id,href,label])=>'<a href="'+href+'"'+(page===id?' aria-current="page"':'')+'>'+label+'</a>').join('')+'</nav>'+
-      '<a class="site-cta nav-launch" href="/road-click">Road Click · Pre-launch</a>'+
+      '<a class="site-cta nav-launch rc-sale-nav" data-sale-nav href="https://structuratools.gumroad.com/l/uncfkv" target="_blank" rel="noopener">Buy Road Click ↗</a>'+
     '</div></header>';
   }
   if(footer){
