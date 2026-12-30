@@ -32,8 +32,8 @@
   if(poster) {
     let next=0;
     poster.addEventListener('error',()=>{
-      if(next===0){poster.src='https://i.ytimg.com/vi/OkhdnBWKPgQ/sddefault.jpg';next++;}
-      else if(next===1){poster.src='https://i.ytimg.com/vi/OkhdnBWKPgQ/hqdefault.jpg';next++;}
+      if(next===0){poster.src='https://i.ytimg.com/vi/OgDqaVIIM3Y/sddefault.jpg';next++;}
+      else if(next===1){poster.src='https://i.ytimg.com/vi/OgDqaVIIM3Y/hqdefault.jpg';next++;}
       else{poster.style.display='none';}
     });
   }
@@ -42,8 +42,8 @@
   play?.addEventListener('click',()=>{
     if(!film||film.querySelector('iframe'))return;
     const frame=document.createElement('iframe');
-    frame.src='https://www.youtube-nocookie.com/embed/OkhdnBWKPgQ?autoplay=1&rel=0';
-    frame.title='Road Click — real SketchUp video demonstration';
+    frame.src='https://www.youtube-nocookie.com/embed/OgDqaVIIM3Y?autoplay=1&rel=0';
+    frame.title='Structura Road Click — presentation';
     frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
     frame.allowFullscreen=true;
     frame.referrerPolicy='strict-origin-when-cross-origin';
