@@ -2,19 +2,39 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/roads", "destination": "/road-click", "permanent": true }
+    {
+      "source": "/roads",
+      "destination": "/road-click",
+      "permanent": true
+    },
+    {
+      "source": "/preview-solace",
+      "destination": "/road-click",
+      "permanent": false
+    },
+    {
+      "source": "/preview-solace.html",
+      "destination": "/road-click",
+      "permanent": false
+    }
   ],
   "headers": [
     {
       "source": "/",
       "headers": [
-        { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, no-store, must-revalidate"
+        }
       ]
     },
     {
       "source": "/(.*).html",
       "headers": [
-        { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, no-store, must-revalidate"
+        }
       ]
     }
   ]
