@@ -1,0 +1,39 @@
+/* Road Click sale bands · shared between product and homepage */
+.rc-commerce{box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1.18fr) minmax(0,1fr);align-items:center;gap:22px;padding:24px 28px;background:linear-gradient(112deg,#031c2a 0%,#062f43 100%);border:1px solid #0e455b;border-radius:20px;margin:28px 0 0;color:#fff;text-align:left;box-shadow:0 12px 28px rgba(3,28,42,.12)}
+.rc-commerce--primary{margin:28px 0 0;padding:30px 32px;border-radius:24px}
+.rc-commerce-info{display:flex;flex-direction:column;gap:7px;min-width:0}
+.rc-commerce-tag{font-size:11px;font-weight:850;letter-spacing:.11em;color:#6cefff;line-height:1.35;display:flex;align-items:center;gap:8px}
+.rc-commerce-tag:before{content:"";width:8px;height:8px;flex:0 0 8px;background:#00c7e8;border-radius:100%}
+.rc-commerce-info>strong{font-size:clamp(21px,2.1vw,29px);line-height:1.08;letter-spacing:-.03em;color:white;overflow-wrap:anywhere}
+.rc-commerce-info>span:last-child,.rc-commerce-action>span{font-size:13px;font-weight:500;line-height:1.35;color:#bad0d8}
+.rc-commerce-price{min-width:0;text-align:left;display:flex;flex-direction:column;gap:5px}
+.rc-commerce-price-row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.rc-commerce-price-row del{font-size:21px;color:#acc5ce;font-weight:650;white-space:nowrap}
+.rc-commerce-price-row b{font-size:clamp(30px,3.8vw,47px);line-height:1.05;font-weight:850;letter-spacing:-.05em;color:#fff;white-space:nowrap}
+.rc-commerce--primary .rc-commerce-price-row b{font-size:clamp(35px,4.1vw,54px)}
+.rc-commerce-discount{display:inline-flex;color:#062c3a;background:#6cefff;align-items:center;min-height:26px;padding:4px 8px;border-radius:7px;font-size:12px;font-weight:850;white-space:nowrap;letter-spacing:0}
+.rc-commerce-base,.rc-commerce-tax{color:#b4d1db;font-size:12px;line-height:1.35;overflow-wrap:anywhere}
+.rc-commerce-tax{color:#d5e9ef}
+.rc-commerce-action{display:flex;flex-direction:column;align-items:stretch;gap:7px;text-align:center;min-width:0}
+.rc-commerce-button{display:flex;align-items:center;justify-content:center;gap:9px;min-height:54px;padding:12px 20px;line-height:1.3;border-radius:12px;color:#032938;background:#00c7e8;font-size:clamp(15px,1.6vw,19px);font-weight:850;text-align:center;text-decoration:none}
+.rc-commerce-button:hover,.rc-commerce-button:focus-visible{background:#6cefff;color:#031c2a;outline:2px solid #fff;outline-offset:3px}
+.rc-commerce--primary .rc-commerce-button{min-height:58px}.rc-commerce-wrap{padding-bottom:32px}
+.nav-cta.rc-sale-nav,.site-cta.rc-sale-nav{background:#00c7e8;color:#032938;border:1px solid #00c7e8;font-weight:850;white-space:nowrap}
+.nav-cta.rc-sale-nav:hover,.site-cta.rc-sale-nav:hover{background:#6cefff;color:#032938}
+.mobile-nav .rc-sale-nav{background:#00c7e8;color:#032938;border-radius:10px;padding:12px!important;font-weight:850}
+.hero-actions .hero-resource-btn{background:#fff;border-color:#d3e2e8;color:#103644}
+.hero-actions .hero-resource-btn b{font-size:11px;color:#057f9e;white-space:nowrap}
+.home-commerce-wrap{width:min(var(--wide,1512px),calc(100% - 88px));margin:auto}
+.home-commerce-wrap .rc-commerce{margin-top:20px}
+.hero .rc-commerce{margin-top:28px}
+.community-inner>.rc-commerce{align-self:stretch}
+.rc-hero .rc-commerce-wrap{padding-bottom:34px}
+@media(min-width:1000px){.rc-commerce-price-row{gap:9px}.rc-commerce-price-row b{font-size:clamp(29px,3.3vw,44px)}}
+@media(max-width:1100px){.rc-commerce{gap:16px;padding:22px}.home-commerce-wrap{width:calc(100% - 54px)}}
+@media(max-width:880px){.rc-commerce{grid-template-columns:1fr 1fr}.rc-commerce-action{grid-column:1/-1}.rc-commerce-action .rc-commerce-button{width:100%}.rc-commerce-price-row{gap:9px}}
+@media(max-width:770px){.home-commerce-wrap{width:calc(100% - 36px)}}
+@media(max-width:560px){.rc-commerce,.rc-commerce--primary{grid-template-columns:minmax(0,1fr);padding:19px;border-radius:17px;gap:16px}.rc-commerce-action{grid-column:auto}.rc-commerce-price-row b{font-size:42px}.rc-commerce-button{font-size:17px}.rc-commerce-base,.rc-commerce-tax{font-size:11px}.rc-commerce-info>span:last-child{font-size:12px}.home-commerce-wrap{width:calc(100% - 30px)}}
+@media(max-width:480px){.nav-cta.rc-sale-nav{display:inline-flex;min-height:36px;font-size:11px;padding:0 9px;margin-left:0;gap:4px}.nav-inner .locale-wrap{margin-left:auto}.nav-inner .rc-sale-nav{margin-left:0}.nav-inner{gap:7px}.mobile-toggle{flex:0 0 36px}.language-select{min-width:54px;padding-left:9px;padding-right:20px}.locale-wrap:after{right:7px}.hero-actions .hero-resource-btn{padding:0 11px}}
+@media(max-width:365px){.nav-inner .rc-sale-nav{font-size:10px;padding:0 6px}.nav-inner .brand span{display:none}.nav-inner{gap:7px}}
+
+@media(max-width:420px){.nav-inner .brand span{display:none}.nav-inner .brand img{width:39px;height:39px;flex-basis:39px}}
